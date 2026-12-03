@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{SITE_NAME}} — {{TAGLINE}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<meta name="keywords" content="{{KEYWORDS}}">
+<meta name="google-site-verification" content="{{GSC_TOKEN}}">
+<link rel="canonical" href="{{SITE_URL}}/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="{{SITE_NAME}}">
+<meta property="og:title" content="{{SITE_NAME}}">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:url" content="{{SITE_URL}}/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f3eee6">
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+{{RAW_NET}}
+<header class="top">
+  <div class="signal" role="img" aria-label="신호등: 초록 볼 만함, 노랑 요약으로 충분, 빨강 건너뛰어도 됨">
+    <button class="lamp green" data-go="green" aria-label="볼 만함"><i></i></button>
+    <button class="lamp yellow" data-go="yellow" aria-label="요약으로 충분"><i></i></button>
+    <button class="lamp red" data-go="red" aria-label="건너뛰어도 됨"><i></i></button>
+  </div>
+</header>
+
+{{RAW_NOTICE}}
+<nav class="tabs" aria-label="신호등 색 선택">
+  <button data-tab="green" class="t-green">초록 <em id="t-green"></em></button>
+  <button data-tab="yellow" class="t-yellow">노랑 <em id="t-yellow"></em></button>
+  <button data-tab="red" class="t-red">빨강 <em id="t-red"></em></button>
+</nav>
+
+<main class="board" id="board">
+  <section class="col" id="col-green" data-light="green"><h2><i class="dot green"></i>볼 만함</h2><div class="list"></div><button class="more">더 보기</button></section>
+  <section class="col" id="col-yellow" data-light="yellow"><h2><i class="dot yellow"></i>요약으로 충분</h2><div class="list"></div><button class="more">더 보기</button></section>
+  <section class="col" id="col-red" data-light="red"><h2><i class="dot red"></i>건너뛰어도 됨</h2><div class="list"></div><button class="more">더 보기</button></section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><b>{{SITE_NAME}}</b> · 나두 — 나의 모든 일상을 AI와 함께 <span id="visits" class="visits" aria-label="방문자">👁</span></p>
+    <p>AI(Gemini)가 자막을 읽어 요약하고 신호등으로 판정해요. 자막이 없으면 영상 앞부분이나 제목·설명으로 요약해요. 판정은 참고용이에요. 영상과 썸네일의 권리는 각 채널에 있어요.</p>
+  </div>
+</footer>
+
+<dialog id="player" aria-label="영상 보기">
+  <div class="pl-head"><b id="pl-title"></b><button id="pl-close" aria-label="닫기">✕</button></div>
+  <div class="pl-frame"><iframe id="pl-iframe" title="YouTube 영상" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+  <div class="pl-body" id="pl-body"></div>
+</dialog>
+
+<script>window.__NS = "{{COUNTER_NS}}"; window.__HOST = "{{SITE_URL}}"; window.__HOME_ADS = {{RAW_HOME_ADS}};</script>
+<script src="/app.js" defer></script>
+</body>
+</html>

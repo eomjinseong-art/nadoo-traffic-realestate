@@ -1,0 +1,803 @@
+{
+  "id": "realestate",
+  "siteName": "나두 신호등 · 부동산",
+  "siteShort": "부동산 신호등",
+  "siteUrl": "https://nadoo-traffic-realestate.vercel.app",
+  "counterNamespace": "nadoo-traffic-realestate",
+  "topicKo": "자동차",
+  "tagline": "부동산 유튜브를 AI가 읽고 정리하는 영상 요약 매체",
+  "description": "청약·부동산 정책·시장 전망 유튜브를 AI가 기사 형식으로 요약하고, 초록(볼 만함)·노랑(요약으로 충분)·빨강(건너뛰어도 됨) 신호등으로 판정해 드려요.",
+  "seoKeywords": [
+    "부동산 유튜브 요약",
+    "청약 정보",
+    "부동산 정책",
+    "아파트 시장 전망",
+    "전세 월세",
+    "재건축",
+    "나두"
+  ],
+  "tagLabel": "지역·단지",
+  "tagHint": "지역·단지·정책 이름 (예: 강남구, 둔촌주공, 특례보금자리론, 신생아 특례대출)",
+  "promptTopic": "부동산(청약, 아파트 시장, 정책·세금, 대출, 재건축·재개발, 전월세, 경매)",
+  "searchQueries": [],
+  "limits": {
+    "lookbackHours": 72,
+    "minViews": 300,
+    "maxPerRun": 5,
+    "dailyCap": 50,
+    "videoFallbackPerRun": 2,
+    "videoFallbackPerDay": 13,
+    "videoMaxMinutes": 60,
+    "videoClipSeconds": 300,
+    "transcriptMaxChars": 30000,
+    "retentionDays": 30,
+    "maxItems": 3000,
+    "chunkSize": 40,
+    "rewritePerRun": 10,
+    "briefingHourKST": 21,
+    "briefingKeep": 90
+  },
+  "channels": [
+    {
+      "id": "UC2QeHNJFfuQWB4cy3M-745g",
+      "name": "부읽남TV_내집마련부터건물주까지",
+      "lang": "ko"
+    },
+    {
+      "id": "UCp8lZRI3NSCXxhn_a_WGVKQ",
+      "name": "표영호 tv  / 경제적 자유와 행복을 위하여",
+      "lang": "ko"
+    },
+    {
+      "id": "UC4uGVGxC9kiYkLBnU1a97Vw",
+      "name": "아영이네 행복주택",
+      "lang": "ko"
+    },
+    {
+      "id": "UCf85o3J5p2EDroOihH_ETxQ",
+      "name": "김종갑의 경제부동산",
+      "lang": "ko"
+    },
+    {
+      "id": "UCZ1TnBS8k1swzD1LR3S9B6w",
+      "name": "모두의부동산",
+      "lang": "ko"
+    },
+    {
+      "id": "UC8L4UAyMMBqK7Ulf3FgkdQA",
+      "name": "집공략",
+      "lang": "ko"
+    },
+    {
+      "id": "UCxfkkxJ_TQlTzbWrby5O5WQ",
+      "name": "세금 아는형",
+      "lang": "ko"
+    },
+    {
+      "id": "UCrxr7eBgbKdz0e1t5ax9kCg",
+      "name": "작가 송희구",
+      "lang": "ko"
+    },
+    {
+      "id": "UCLJieOlbAeWn2qn8kjNo29w",
+      "name": "임대알리미 TV",
+      "lang": "ko"
+    },
+    {
+      "id": "UCfqtkiSo8VUHURejfW-GcRQ",
+      "name": "김딸기",
+      "lang": "ko"
+    },
+    {
+      "id": "UCK6bIuN3aDIV4F53QQ4__Ng",
+      "name": "AforU 아포유",
+      "lang": "ko"
+    },
+    {
+      "id": "UCD9vzSxZ69pjcnf8hgCQXVQ",
+      "name": "채부심 - 채상욱의 부동산 심부름센터",
+      "lang": "ko"
+    },
+    {
+      "id": "UCysO8h0ZdipoFZd-2-EZ4uQ",
+      "name": "놀라운부동산",
+      "lang": "ko"
+    },
+    {
+      "id": "UCKosTo5bqKm4v264z2zDnFQ",
+      "name": "스마트튜브(스튜TV)",
+      "lang": "ko"
+    },
+    {
+      "id": "UCLQg9zEkn2n9UHVqJdis-OA",
+      "name": "인생부동산",
+      "lang": "ko"
+    },
+    {
+      "id": "UCKcXypG00FkZfI_4FIcN1kA",
+      "name": "박병찬의 부자병법",
+      "lang": "ko"
+    },
+    {
+      "id": "UCr8tO6DbPIaZw6R5nSNq07A",
+      "name": "[이현철] 아파트사이클연구소",
+      "lang": "ko"
+    },
+    {
+      "id": "UCx6_YlCIzmnQweIAqkqLIOQ",
+      "name": "이주임의 회사 몰래하는 부동산",
+      "lang": "ko"
+    },
+    {
+      "id": "UCHOPWa8g36QPHB00JmdZluw",
+      "name": "채널 제네시스박",
+      "lang": "ko"
+    },
+    {
+      "id": "UCU_ZmyDbx6tJ0vrKm4v54jQ",
+      "name": "재개발은 진와이스",
+      "lang": "ko"
+    },
+    {
+      "id": "UCNj4VVVJSLVARaQg_rp38zw",
+      "name": "NO.1 경매채널_행꿈사",
+      "lang": "ko"
+    },
+    {
+      "id": "UCuxjbj_ky77BrPaAs4f7Abg",
+      "name": "부동산쇼",
+      "lang": "ko"
+    },
+    {
+      "id": "UCTjFuqeZ-KnhdVf961tH--g",
+      "name": "부동산맛집 고한샘",
+      "lang": "ko"
+    },
+    {
+      "id": "UCm6pbg_dXWOrTggt9zCECAQ",
+      "name": "부동산 경제학TV [랜드스타에셋]",
+      "lang": "ko"
+    },
+    {
+      "id": "UCcO3WDALk4_1jJfDRv5Ykyw",
+      "name": "정창래의 부동산 성공투자",
+      "lang": "ko"
+    },
+    {
+      "id": "UC3azbZFCFrt53KoQEjhEXiQ",
+      "name": "부동산은 땅땅무슨땅",
+      "lang": "ko"
+    },
+    {
+      "id": "UC9meL6XNNckzlleWelmO9tQ",
+      "name": "투미부동산[투미TV]",
+      "lang": "ko"
+    },
+    {
+      "id": "UCu9SkglGtbnwtht-fP75Nbw",
+      "name": "한문도TV_부동산채널",
+      "lang": "ko"
+    },
+    {
+      "id": "UCkLVKNpfwwaovHwavw1Au_g",
+      "name": "유근용의 투자공부",
+      "lang": "ko"
+    },
+    {
+      "id": "UCEPcMXd3yQWolxBHSGOd07w",
+      "name": "부동산2인자_안전하고 확실한 부동산투자",
+      "lang": "ko"
+    },
+    {
+      "id": "UCMGLnPHUBeKURQjYk9ogX5Q",
+      "name": "이승훈 부동산 연구소 ",
+      "lang": "ko"
+    },
+    {
+      "id": "UCqqVkJjVCjQBqWTkeVL534A",
+      "name": "고단백부동산",
+      "lang": "ko"
+    },
+    {
+      "id": "UC57afMs8CRYBir28yejxWiQ",
+      "name": "세빛희 sevity",
+      "lang": "ko"
+    },
+    {
+      "id": "UCD_GS8VmhbRvNrCn3plPX9A",
+      "name": "SH tv_서울주택도시개발공사",
+      "lang": "ko"
+    },
+    {
+      "id": "UCvVdyIjSEmPGtQlZG9X4H4Q",
+      "name": "파이팅팔콘 (부동산파일럿)",
+      "lang": "ko"
+    },
+    {
+      "id": "UCwZzWtI-uwoYSDaubTx7Tzw",
+      "name": "아임해피 정지영",
+      "lang": "ko"
+    },
+    {
+      "id": "UCARu95WiKt85wMVvJ_tx7tw",
+      "name": "이웃사람 《부동산TV》",
+      "lang": "ko"
+    },
+    {
+      "id": "UCiT4qN315FUqeB4tbrWu_Ig",
+      "name": "돈되는 부동산",
+      "lang": "ko"
+    },
+    {
+      "id": "UCxsDMRiUIUQcTAj2C5YcdsQ",
+      "name": "실거주부동산",
+      "lang": "ko"
+    },
+    {
+      "id": "UCAnX3XuRH7_1KiTwM_arLgw",
+      "name": "월세모닝콜TV 세연쌤 - 소액경매",
+      "lang": "ko"
+    },
+    {
+      "id": "UCFZvSIQk2X3VrZJhc1QPJ_A",
+      "name": "쉬운부동산",
+      "lang": "ko"
+    },
+    {
+      "id": "UCu61x77ULoV6nyTSOS42aJA",
+      "name": "LH청약센터",
+      "lang": "ko"
+    },
+    {
+      "id": "UCPmI5ygQuHcDsb_HZDxBhWA",
+      "name": "청약홈TV",
+      "lang": "ko"
+    },
+    {
+      "id": "UClWhdsAcFX-t5OsBC7yWuSA",
+      "name": "부동산쿨TV",
+      "lang": "ko"
+    },
+    {
+      "id": "UCa08Pwp6Rj7jGz6QElDHojw",
+      "name": "상가투자, 토지투자 김종율TV",
+      "lang": "ko"
+    },
+    {
+      "id": "UC6inuEkuN_Xq2sjfO8MLXeQ",
+      "name": "이상우 부동산 애널리스트",
+      "lang": "ko"
+    },
+    {
+      "id": "UCcl46r1PLtVh9oOKmV7fEKw",
+      "name": "보이는부동산-경매공매",
+      "lang": "ko"
+    },
+    {
+      "id": "UC5WOMHb5hqula6LVc08cW4A",
+      "name": "부동산 시민교수 - 부티인",
+      "lang": "ko"
+    },
+    {
+      "id": "UC9m7OVISY5RrlIOvyrB9EdQ",
+      "name": "세금의 모든것 - 가감세무TV",
+      "lang": "ko"
+    },
+    {
+      "id": "UCTLF95GCXoVKibbCg_KzrDg",
+      "name": "윤테크",
+      "lang": "ko"
+    },
+    {
+      "id": "UCtsZxzIB7A7eIoikC6BPf1Q",
+      "name": "택스SHOW",
+      "lang": "ko"
+    },
+    {
+      "id": "UCUPVXTwjAERAB4Og7czjPcw",
+      "name": "이경민의 부동산하이킥",
+      "lang": "ko"
+    },
+    {
+      "id": "UCU-sDFa8ZckKQuYBgcox4Fw",
+      "name": "청약전문가 베니아TV",
+      "lang": "ko"
+    },
+    {
+      "id": "UCmDBkGyVLKeNndxx6QarZqw",
+      "name": "경매와 상가투자 | 부가남",
+      "lang": "ko"
+    },
+    {
+      "id": "UCU09s-DZfqlZsbIm49WbOZw",
+      "name": "김경민의 노트",
+      "lang": "ko"
+    },
+    {
+      "id": "UCMsuAb9v3Q1AB89bB5EFK7A",
+      "name": "하이클래스부동산",
+      "lang": "ko"
+    },
+    {
+      "id": "UC90rccBZk6mUkv4COdkxLfQ",
+      "name": "verris 베리스",
+      "lang": "ko"
+    },
+    {
+      "id": "UC2rRsSOig2nHpGQhH8A8CcQ",
+      "name": "부동산김사부TV",
+      "lang": "ko"
+    },
+    {
+      "id": "UC_2RIlf74F6fkhl3Q3QXFRg",
+      "name": "이현정TV_부동산 투자 시작, 왕초보 경매 ",
+      "lang": "ko"
+    },
+    {
+      "id": "UCOID2CZ9sfDTNl7QiT-eSug",
+      "name": "김종희부동산",
+      "lang": "ko"
+    },
+    {
+      "id": "UClNCrTPcoScuCKjNHEsbydg",
+      "name": "KRE 미국 부동산 투자",
+      "lang": "ko"
+    },
+    {
+      "id": "UC9DZcST6MLWpJxLvnSK3tCQ",
+      "name": "부동산360",
+      "lang": "ko"
+    },
+    {
+      "id": "UCnLYq5nry1b8yhbAzUnYNZg",
+      "name": "경매가 알고싶다",
+      "lang": "ko"
+    },
+    {
+      "id": "UCBNUcGXcGSNIzd2EjxmSesQ",
+      "name": "광주 부동산 채널",
+      "lang": "ko"
+    },
+    {
+      "id": "UC3a5QZ8RprTz5tDWsUdbcPA",
+      "name": "땅땅이의 부동산경매",
+      "lang": "ko"
+    },
+    {
+      "id": "UCXiDk1r8MDRqTD0j2BxNWWQ",
+      "name": "한국부동산원",
+      "lang": "ko"
+    },
+    {
+      "id": "UCgOtNjM_OCMkAfE7kq7PEvQ",
+      "name": "청약전문가 열정로즈TV",
+      "lang": "ko"
+    },
+    {
+      "id": "UCCxNJ1sKeq8k1-zTkSFbttg",
+      "name": "내집마련 여기어때",
+      "lang": "ko"
+    },
+    {
+      "id": "UC-9wK49qHlUp-ic41xoyCfQ",
+      "name": "월용이의 모모청약",
+      "lang": "ko"
+    },
+    {
+      "id": "UCjycgzJ_NStSMG2vT3XC1Yw",
+      "name": "모읽남TV_수도권 청약 & 부동산정보",
+      "lang": "ko"
+    },
+    {
+      "id": "UCa5-o-21kVJ3vEEmDKioNBg",
+      "name": "재개발·토지보상 어시스트",
+      "lang": "ko"
+    },
+    {
+      "id": "UC6SGRTdNiY_bbpha0yQURkQ",
+      "name": "황금나침반의 부동산경매",
+      "lang": "ko"
+    },
+    {
+      "id": "UCSYLLzRsqZQOMQrHDc95aSQ",
+      "name": "유이사의 부동산스터디",
+      "lang": "ko"
+    },
+    {
+      "id": "UCWszmQybNJzkw3J7HRMZPYQ",
+      "name": "도나쓰의 내집마련TV",
+      "lang": "ko"
+    },
+    {
+      "id": "UCuP1lYrTtXKYpLsq57WVyPQ",
+      "name": "가격공식_라온",
+      "lang": "ko"
+    },
+    {
+      "id": "UC-DffRmxLhLm1WcdNSevpcg",
+      "name": "부동산경매PT",
+      "lang": "ko"
+    }
+  ],
+  "sections": [
+    {
+      "key": "subscription",
+      "label": "청약"
+    },
+    {
+      "key": "market",
+      "label": "시장 전망"
+    },
+    {
+      "key": "policy",
+      "label": "정책·세금"
+    },
+    {
+      "key": "invest",
+      "label": "투자·경매"
+    },
+    {
+      "key": "rent",
+      "label": "전월세"
+    },
+    {
+      "key": "etc",
+      "label": "기타"
+    }
+  ],
+  "outletKind": "AI 영상 요약 매체",
+  "contactUrl": "https://tinalinkeom.vercel.app/",
+  "monetization": {
+    "_help": "group별 후보 목록. url은 기존 실제 제휴 링크만(nadoo-ads/ads.json). days=노출 요일(KST 0=일).",
+    "coupang": [
+      {
+        "id": "cp-box",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "📦",
+        "title": "이사 박스·테이프",
+        "copy": "짐 싸기 전에 박스와 테이프부터 넉넉히.",
+        "cta": "쿠팡에서 이사 박스 보기"
+      },
+      {
+        "id": "cp-storage",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "🗄️",
+        "title": "수납 정리함",
+        "copy": "새 집은 처음 정리할 때가 제일 쉬워요.",
+        "cta": "쿠팡에서 수납함 보기"
+      },
+      {
+        "id": "cp-clean",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "🧽",
+        "title": "입주 청소 용품",
+        "copy": "입주 전 청소, 필요한 것만 골라 담아 보세요.",
+        "cta": "쿠팡에서 청소 용품 보기"
+      },
+      {
+        "id": "cp-curtain",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "🪟",
+        "title": "암막 커튼",
+        "copy": "새 집 창 크기에 맞는 커튼부터.",
+        "cta": "쿠팡에서 커튼 보기"
+      },
+      {
+        "id": "cp-light",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "💡",
+        "title": "LED 조명",
+        "copy": "방 분위기는 조명 하나로 바뀌어요.",
+        "cta": "쿠팡에서 조명 보기"
+      },
+      {
+        "id": "cp-doorlock",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "🔐",
+        "title": "도어락",
+        "copy": "새 집 들어가면 비밀번호부터 바꾸는 게 마음 편해요.",
+        "cta": "쿠팡에서 도어락 보기"
+      },
+      {
+        "id": "cp-tool",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "🔧",
+        "title": "가정용 공구 세트",
+        "copy": "선반 하나 다는 데도 공구가 있어야 해요.",
+        "cta": "쿠팡에서 공구 세트 보기"
+      },
+      {
+        "id": "cp-bedding",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "🛏️",
+        "title": "새 집 침구",
+        "copy": "첫날 밤 잘 자는 게 이사 마무리예요.",
+        "cta": "쿠팡에서 침구 보기"
+      },
+      {
+        "id": "cp-book",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "📘",
+        "title": "부동산 공부 책",
+        "copy": "영상으로 훑고, 책으로 청약·세금을 차분히.",
+        "cta": "쿠팡에서 부동산 책 보기"
+      }
+    ],
+    "cpa": [
+      {
+        "id": "u3su",
+        "type": "cpa",
+        "url": "https://u3suh6w4ri.sens.kr",
+        "emoji": "🚚",
+        "title": "이사 견적, 비교부터",
+        "copy": "이사 날짜와 짐 양을 알려 주면 업체 견적을 비교해 볼 수 있어요.",
+        "cta": "이사 견적 보기"
+      },
+      {
+        "id": "h2h8",
+        "type": "cpa",
+        "url": "https://h2h8jly4kl.sens.kr",
+        "emoji": "📦",
+        "title": "포장이사 견적 상담",
+        "copy": "포장이사·반포장이사 견적을 상담으로 미리 확인해 보세요.",
+        "cta": "견적 상담 보기"
+      },
+      {
+        "id": "l7no",
+        "type": "cpa",
+        "url": "https://l7nor4i7hu.sens.kr",
+        "emoji": "🌐",
+        "title": "이사 가면 인터넷도 새로",
+        "copy": "새 집 인터넷·TV 결합 요금과 혜택을 비교 상담으로 확인해 보세요.",
+        "cta": "비교 상담 보기"
+      }
+    ],
+    "plan": {
+      "청약": [
+        "cpa",
+        "coupang"
+      ],
+      "시장 전망": [
+        "cpa",
+        "coupang"
+      ],
+      "정책·세금": [
+        "cpa",
+        "coupang"
+      ],
+      "투자·경매": [
+        "cpa",
+        "coupang"
+      ],
+      "전월세": [
+        "cpa",
+        "coupang"
+      ],
+      "기타": [
+        "cpa",
+        "coupang"
+      ],
+      "home": [
+        "cpa",
+        "coupang"
+      ]
+    }
+  },
+  "crossLinks": [
+    {
+      "title": "나두 신호등 · 코인",
+      "desc": "코인 유튜브 신호등",
+      "url": "https://nadoo-traffic-coin.vercel.app/"
+    },
+    {
+      "title": "시니어 정리·돌봄 노트",
+      "desc": "부모님 집 정리·돌봄, 미리 알아 두기",
+      "url": "https://senior-care-note.vercel.app/"
+    },
+    {
+      "title": "나두 신호등 · 자동차",
+      "desc": "자동차 유튜브 신호등",
+      "url": "https://nadoo-traffic-car.vercel.app/"
+    },
+    {
+      "title": "나두 신호등 · AI툴",
+      "desc": "AI 툴 유튜브 신호등",
+      "url": "https://nadoo-traffic-ai.vercel.app/"
+    }
+  ],
+  "googleSiteVerification": "LglMaYLzS6dacAPQ5ZgZdPgzdtfLbp_1Rk5vh3WNPlM",
+  "homeColumnAds": [
+    {
+      "id": "u3su",
+      "type": "cpa",
+      "url": "https://u3suh6w4ri.sens.kr",
+      "title": "이사 견적, 비교부터",
+      "copy": "이사 날짜와 짐 양을 알려 주면 업체 견적을 비교해 볼 수 있어요.",
+      "cta": "이사 견적 보기",
+      "disclosure": "이 광고는 제휴(CPA) 마케팅이 포함되어 있으며, 상담·가입이 이뤄지면 운영자가 수수료를 받을 수 있습니다.",
+      "source": "제휴 광고"
+    },
+    {
+      "id": "h2h8",
+      "type": "cpa",
+      "url": "https://h2h8jly4kl.sens.kr",
+      "title": "포장이사 견적 상담",
+      "copy": "포장이사·반포장이사 견적을 상담으로 미리 확인해 보세요.",
+      "cta": "견적 상담 보기",
+      "disclosure": "이 광고는 제휴(CPA) 마케팅이 포함되어 있으며, 상담·가입이 이뤄지면 운영자가 수수료를 받을 수 있습니다.",
+      "source": "제휴 광고"
+    },
+    {
+      "id": "l7no",
+      "type": "cpa",
+      "url": "https://l7nor4i7hu.sens.kr",
+      "title": "이사 가면 인터넷도 새로",
+      "copy": "새 집 인터넷·TV 결합 요금과 혜택을 비교 상담으로 확인해 보세요.",
+      "cta": "비교 상담 보기",
+      "disclosure": "이 광고는 제휴(CPA) 마케팅이 포함되어 있으며, 상담·가입이 이뤄지면 운영자가 수수료를 받을 수 있습니다.",
+      "source": "제휴 광고"
+    },
+    {
+      "id": "cp-box",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "이사 박스·테이프",
+      "copy": "짐 싸기 전에 박스와 테이프부터 넉넉히.",
+      "cta": "쿠팡에서 이사 박스 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-storage",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "수납 정리함",
+      "copy": "새 집은 처음 정리할 때가 제일 쉬워요.",
+      "cta": "쿠팡에서 수납함 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-clean",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "입주 청소 용품",
+      "copy": "입주 전 청소, 필요한 것만 골라 담아 보세요.",
+      "cta": "쿠팡에서 청소 용품 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-curtain",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "암막 커튼",
+      "copy": "새 집 창 크기에 맞는 커튼부터.",
+      "cta": "쿠팡에서 커튼 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-light",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "LED 조명",
+      "copy": "방 분위기는 조명 하나로 바뀌어요.",
+      "cta": "쿠팡에서 조명 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-doorlock",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "도어락",
+      "copy": "새 집 들어가면 비밀번호부터 바꾸는 게 마음 편해요.",
+      "cta": "쿠팡에서 도어락 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-tool",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "가정용 공구 세트",
+      "copy": "선반 하나 다는 데도 공구가 있어야 해요.",
+      "cta": "쿠팡에서 공구 세트 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-bedding",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "새 집 침구",
+      "copy": "첫날 밤 잘 자는 게 이사 마무리예요.",
+      "cta": "쿠팡에서 침구 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-book",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "부동산 공부 책",
+      "copy": "영상으로 훑고, 책으로 청약·세금을 차분히.",
+      "cta": "쿠팡에서 부동산 책 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    }
+  ],
+  "topicName": "부동산",
+  "network": [
+    {
+      "id": "car",
+      "label": "자동차",
+      "url": "https://nadoo-traffic-car.vercel.app/"
+    },
+    {
+      "id": "ai",
+      "label": "AI툴",
+      "url": "https://nadoo-traffic-ai.vercel.app/"
+    },
+    {
+      "id": "realestate",
+      "label": "부동산",
+      "url": "https://nadoo-traffic-realestate.vercel.app/"
+    },
+    {
+      "id": "coin",
+      "label": "코인",
+      "url": "https://nadoo-traffic-coin.vercel.app/"
+    },
+    {
+      "id": "it",
+      "label": "IT리뷰",
+      "url": "https://nadoo-traffic-it.vercel.app/"
+    }
+  ],
+  "headlineRule": "지역·단지·정책 이름 포함",
+  "slugExample": "seoul-apartment-subscription-schedule",
+  "verdictGreen": "실거래가·청약 일정·정책 원문·세금 계산처럼 근거가 분명한 구체 정보나 데이터 분석",
+  "verdictRed": "과장된 제목(폭등·폭락 단정), 분양·상담 홍보 위주, 근거 부족한 전망, 알맹이 없음",
+  "aboutGreen": "실거래가·청약 일정·정책 원문·세금 계산처럼 근거가 분명한 정보가 있어요.",
+  "briefFlow": "청약·정책·시장 등 흐름",
+  "fallbackSlug": "real-estate-news",
+  "adModelFallback": "",
+  "guessRules": [
+    [
+      "청약|분양|당첨|특공",
+      "청약"
+    ],
+    [
+      "전세|월세|임대|세입자",
+      "전월세"
+    ],
+    [
+      "정책|대출|세금|양도세|종부세|규제|금리",
+      "정책·세금"
+    ],
+    [
+      "경매|공매|투자|재개발|재건축|상가|토지",
+      "투자·경매"
+    ],
+    [
+      "전망|시장|집값|시세|하락|상승",
+      "시장 전망"
+    ]
+  ],
+  "promptExtra": [
+    "시장 전망은 단정하지 말고 '~라는 분석이다', '~라고 주장했다'처럼 출처를 밝혀 써. 매수·매도 권유 문장은 쓰지 마."
+  ],
+  "aboutRed": "과장된 제목, 분양·상담 홍보 위주, 근거가 부족한 전망 위주의 영상이에요.",
+  "homeNotice": "<b>정보 제공용</b> · AI가 영상을 요약한 참고 정보이며 투자·법률·세무 조언이 아닙니다. 중요한 결정 전에는 공식 공고와 전문가 상담을 확인해 주세요."
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nadoo-traffic-realestate.vercel.app/sitemap.xml
